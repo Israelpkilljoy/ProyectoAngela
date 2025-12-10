@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ESTILOS PARA LA CARTA */
+        .carta {
+        display: none;
+        max-width: 600px; /* Más ancho */
+        margin: 20px auto;
+        padding: 20px;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.5;
+        position: relative;
+        }
+
+        .carta.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .carta-close {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            background: var(--pink-dark);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav">
+        <div class="logo">❤️ El rincón de Angela</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="carta1.html">Carta 1</a>
+            <a href="carta2.html">Carta 2</a>
+            <a href="carta3.html">Carta 3</a>
+            <a href="carta4.html">Carta 4</a>
+            <a href="carta5.html">Carta 5</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <h1>❤️ El rincón de Angela</h1>
+        <p>Haz clic en el siguiente boton para la sopresa uwu</p>
+        <button class="btn" id="openCarta">Abrir Carta 💖</button>
+    </section>
+
+    <!-- CARTA -->
+    <div class="carta" id="carta">
+        <button class="carta-close" id="closeCarta">&times;</button>
+        <h2>Amada Angela</h2>
+         <p style="text-align: justify;">
+Escribo estas palabras con el corazón pesado y las manos temblorosas, consciente de que ningun mensaje podrá nunca cargar con el peso del error que cometí. Necesito que sepas, antes que nada, que esto no es una excusa. Es un reconocimiento profundo y doloroso de mi falta, y un intento humilde de abrir mi pecho para que veas el arrepentimiento que vive allí.
+<br>
+Te mentí. Esas tres palabras resuenan en mi conciencia como un eco amargo cada hora del día. Rompí la confianza, ese puente invisible y tan frágil que habíamos construido ladrillo a ladrillo con honestidad y tiempo durante 4 años. Al hacerlo, no solo traicioné tu fe en mí, sino que traicioné los principios más básicos de lo que significa querer a alguien y respetarlo. Fue un acto cobarde, un momento de debilidad o confusión que elegí resolver con una mentira, y no hay justificación que valga.
+<br>
+Comprendo, con una claridad que me corta el aliento, lo que esta mentira ha provocado, y sus consecuencias. No es solo el hecho en sí, sino la grieta que ha abierto entre nosotros. Ha sembrado duda donde antes había certeza, y ha pintado de desconfianza recuerdos que eran puros. Te ha hecho cuestionar no solo mis palabras pasadas, sino también nuestra verdad presente y la posibilidad de un futuro. Esta consecuencia, este dolor que veo o imagino en ti, es mi mayor castigo y mi mayor dolor, pero dejame decirte que me estoy esforzando para volver a lo que eramos.
+<br>
+Quiero que sepas por qué realice esta carta, es para que entiendas la intención que tengo de enmendar de mi error. Simplemente en el momento estuve asustado por tanta cosa que me rodeaba que no supe como actuar en el momento, y se que el problema fue que no te contara lo que paso. Fue un razonamiento egoísta y miope. Puse mi miedo por delante de tu derecho a la verdad y de la salud de nuestro vínculo. Fue la decisión equivocada, y lo lamento con cada fibra de mi ser.
+<br>
+Por eso, hoy, frente a ti y a mi propia conciencia, te pido perdón. Una disculpa verdadera, sin reservas. Te pido perdón por haber roto la confianza que me habías dado con tanta generosidad. Te pido perdón por el dolor, la confusión y la decepción que he causado en tu corazón. Te pido perdón por haber empañado la belleza de lo que tenemos con mi falta de valentía.
+<br>
+Esta carta no es el final de mi petición de perdón, sino el principio de mi compromiso para reconstruir lo que he dañado. Entiendo que la confianza no se repara con palabras, sino con acciones constantes, transparentes y con el tiempo. No te pido que me creas ahora. Y decirte gracias por la oportunidad que me diste, dare todo de mi para demostrártelo día a día. Prometo, con solemnidad, cultivar una honestidad radical, incluso cuando sea difícil. Prometo comunicarme abiertamente, sin esconder nada. Prometo escuchar tu dolor, tu enojo y tu desconfianza, sin defenderme, porque mereces expresarlo todo. Y sobre todo, prometo respetar las peticiones que hiciste, porque sé que este proceso no es sobre mí, sino sobre el dolor que te causé.
+<br>
+Eres una persona increíblemente valiosa, con un corazón honesto y luminoso que no merecía esta sombra. Aprecio cada momento de sinceridad, risa y apoyo que hemos compartido, y la idea de haber puesto eso en riesgo me devasta. Te quiero, te respeto y te valoro más allá de esta enorme equivocación.
+<br>
+Espero con esta carta demostrar el amor y compromido que tengo. Solo quería que tuvieras esto, mis palabras más sinceras, para que supieras la verdad de mi arrepentimiento. Estaré aquí, trabajando en ser la persona en quien puedas volver a confiar.
+<br>
+Con todo mi arrepentimiento y la esperanza de enmendar mi error,
+<br>
+Tu novio querido: <b> Israel Acarapi</b>
+        </p>
+    </div>
+
+<script>
+    // NAVBAR RESPONSIVE
+    const btn = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // CARTA
+    const openCartaBtn = document.getElementById('openCarta');
+    const closeCartaBtn = document.getElementById('closeCarta');
+    const carta = document.getElementById('carta');
+
+    openCartaBtn.addEventListener('click', () => {
+        carta.classList.add('active');
+        carta.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    closeCartaBtn.addEventListener('click', () => {
+        carta.classList.remove('active');
+    });
+</script>
+</body>
+</html>

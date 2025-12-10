@@ -1,0 +1,210 @@
+:root {
+    --pink: #ffb6d9;
+    --pink-dark: #ff5a9e;
+    --bg: #fff3f8;
+    --text: #5a2a3a;
+    --card: #ffffff;
+    --shadow: 0 4px 18px rgba(255, 90, 158, 0.15);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+/* NAV */
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: var(--card);
+    box-shadow: var(--shadow);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-weight: 700;
+    color: var(--pink-dark);
+    font-size: 20px;
+}
+
+.nav-toggle {
+    font-size: 28px;
+    background: none;
+    border: none;
+    display: none;
+    cursor: pointer;
+    color: var(--pink-dark);
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    transition: all 0.3s ease-in-out;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    padding: 8px 12px;
+    color: var(--text);
+    font-weight: 600;
+    border-radius: 10px;
+}
+
+.nav-menu a:hover {
+    background: var(--pink);
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h1 {
+    font-size: 32px;
+    color: var(--pink-dark);
+}
+
+.hero p {
+    margin: 10px 0 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--pink-dark);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: var(--shadow);
+}
+
+/* FOTOS */
+.fotos {
+    padding: 1px 20px;
+    text-align: center;
+}
+
+.fotos h2 {
+    font-size: 28px;
+    color: var(--pink-dark);
+    margin-bottom: 20px;
+}
+
+.fotos .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    justify-items: center;
+}
+
+.item {
+    background: var(--card);
+    padding: 40px 0;
+    border-radius: 12px;
+    font-size: 28px;
+    box-shadow: var(--shadow);
+}
+
+/* CONTACTO */
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #ffd3e8;
+    border-radius: 12px;
+    background: white;
+}
+
+button {
+    padding: 12px;
+    background: var(--pink-dark);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #7e4b63;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .nav-toggle {
+        display: block;
+        color: var(--pink-dark);
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 65px;
+        right: 20px;
+        background: var(--pink);
+        flex-direction: column;
+        width: 180px;
+        padding: 10px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        display: none;
+    }
+
+    .nav-menu.active {
+        display: flex;
+    }
+
+    .nav-menu a {
+        padding: 10px;
+        margin: 5px 0;
+        text-align: center;
+        color: white;
+        font-weight: 600;
+        border-radius: 8px;
+    }
+
+    .nav-menu a:hover {
+        background: var(--pink-dark);
+        color: white;
+    }
+
+    .galeria .grid,
+    .fotos .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-menu {
+        width: 100%;
+        right: 0;
+        top: 60px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+}

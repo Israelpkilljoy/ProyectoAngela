@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ESTILOS PARA LA CARTA */
+        .carta {
+        display: none;
+        max-width: 600px; /* Más ancho */
+        margin: 20px auto;
+        padding: 20px;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.5;
+        position: relative;
+        }
+
+        .carta.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .carta-close {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            background: var(--pink-dark);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav">
+        <div class="logo">❤️ El rincón de Angela</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="carta1.html">Carta 1</a>
+            <a href="carta2.html">Carta 2</a>
+            <a href="carta3.html">Carta 3</a>
+            <a href="carta4.html">Carta 4</a>
+            <a href="carta5.html">Carta 5</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <h1>❤️ El rincón de Angela</h1>
+        <p>Haz clic en el siguiente boton para la sopresa uwu</p>
+        <button class="btn" id="openCarta">Abrir Carta 💖</button>
+    </section>
+
+    <!-- CARTA -->
+    <div class="carta" id="carta">
+        <button class="carta-close" id="closeCarta">&times;</button>
+        <h2>Estimada Angela</h2>
+        <p style="text-align: justify;">
+Hay un paisaje en mi mente que se ha quedado quieto, como un cuadro al que le falta la luz más importante. Son nuestros sueños, o bueno los sueños que creia que teniamos. Esa casita que imaginabamos al momento de estar a solas, tantos lugares por visitar, un hogar por construir, esas risas y momentos por compartir en un futuro que imaginábamos brillante y común. Sé que mis acciones pusieron una pausa a todo eso. Sé que la confianza, ese suelo firme sobre el que se construyen los sueños, se resquebrajó, y con ella, quizás, se desdibujó el horizonte que compartíamos.
+<br>
+Hoy no escribo solo para mirar al pasado con culpa. Escribo, con una humildad profunda y una esperanza temblorosa, para mirar hacia adelante. Para pedirte que contemplemos la posibilidad, no de ignorar lo sucedido, sino de trascenderlo juntos. Para pedirte que soñemos de nuevo, en nuestra casa, nuestros futuros hijos y los momentos que podriamos pasar.
+<br>
+No ignoro el daño. Lo llevo como un peso en el pecho que me recuerda, cada día, el valor de lo que puse en riesgo. He pasado el fin de semana reflexionando, no solo en mi error, sino en la belleza de lo que teníamos. En la magia que surgía cuando alineábamos nuestros deseos y decíamos "Quisera tener...". En la fuerza que me daba saber que mis sueños no eran solo míos, sino que se entrelazaban con los tuyos para crear algo más grande y hermoso.
+<br>
+Por eso te pido esto, sabiendo que no es un derecho, sino una meta que debo consguir: te pido que consideremos retomar nuestros sueños.
+<br>
+No desde el mismo lugar, porque ese lugar ya no existe. Sino desde un nuevo punto de partida, uno forjado en la lección aprendida, en la honestidad renovada y en un compromiso más consciente. Un lugar donde la comunicación sea nuestro cimiento más sólido. Imaginemos, por un momento, poder rescatar esos planes del cajón donde quizás los guardamos. Poder volver a hablar de ellos sin amargura, sino con la cautelosa y valiente esperanza de quien decide que lo que se construyó con tanto amor merece una oportunidad.
+<br>
+Sueño con volver a escucharte decir "me gustaría…" y poder añadir "…y yo te acompañaré". Sueño con que nuestras metas individuales vuelvan a encontrar eco y apoyo en el corazón del otro. Sé que los caminos podrían ser distintos ahora, quizás más lentos, sin duda más conscientes. Pero el destino, ese anhelo compartido de felicidad, compañía y crecimiento, podría ser el mismo.
+<br>
+Espero que el retomar el camino sea pronto. Solo te pido que dejes que la idea habite en un rincón de tu mente. Que la riegues, o no, con tu tiempo y tu corazón. Yo, por mi parte, estoy aquí. Trabajando cada día para ser la persona fiable y transparente con la que valga la pena soñar a futuro. La persona que no solo te promete el mundo, sino que te camina a tu lado, paso a paso, con las manos abiertas y el corazón limpio, para construirlo contigo.
+<br>
+Porque eres mi sueño más preciado, mi reynita Angela. Y el sueño de "nosotros" era el más bello que jamás tuve. Si me das la oportunidad, lucharé con todo lo que soy para que vuelva a florecer, más fuerte y más verdadero que nunca.
+<br>
+Con todo mi amor y la más sincera de las esperanzas,
+<br>
+Tu mejor admirador: <b> Israel Acarapi</b>
+        </p>
+    </div>
+
+<script>
+    // NAVBAR RESPONSIVE
+    const btn = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // CARTA
+    const openCartaBtn = document.getElementById('openCarta');
+    const closeCartaBtn = document.getElementById('closeCarta');
+    const carta = document.getElementById('carta');
+
+    openCartaBtn.addEventListener('click', () => {
+        carta.classList.add('active');
+        carta.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    closeCartaBtn.addEventListener('click', () => {
+        carta.classList.remove('active');
+    });
+</script>
+</body>
+</html>

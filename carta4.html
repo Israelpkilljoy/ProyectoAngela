@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ESTILOS PARA LA CARTA */
+        .carta {
+        display: none;
+        max-width: 600px; /* Más ancho */
+        margin: 20px auto;
+        padding: 20px;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.5;
+        position: relative;
+        }
+
+        .carta.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .carta-close {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            background: var(--pink-dark);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav">
+        <div class="logo">❤️ El rincón de Angela</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="carta1.html">Carta 1</a>
+            <a href="carta2.html">Carta 2</a>
+            <a href="carta3.html">Carta 3</a>
+            <a href="carta4.html">Carta 4</a>
+            <a href="carta5.html">Carta 5</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <h1>❤️ El rincón de Angela</h1>
+        <p>Haz clic en el siguiente boton para la sopresa uwu</p>
+        <button class="btn" id="openCarta">Abrir Carta 💖</button>
+    </section>
+
+    <!-- CARTA -->
+    <div class="carta" id="carta">
+        <button class="carta-close" id="closeCarta">&times;</button>
+        <h2>Mi bella Angela</h2>
+        <p style="text-align: justify;">
+Hay veces en las que el silencio se convierte en ruido, y otras en las que las palabras, por abundantes que sean, parecen quedarse cortas. Hoy intentaré, con este corazón abierto, que las mías logren acercarse a una verdad que llevo tatuada en el alma: tú eres lo más preciado para mí.
+<br>
+No lo digo como una palabra rebuscada, ni como una frase aprendida. Lo digo con la certeza que da el haber mirado dentro de uno mismo y haber encontrado, en lo más profundo, un nombre, un rostro, una esencia que lo da todo su sentido. Lo digo después de haberme equivocado, de haber visto de cerca la posibilidad de perderte, y de haber comprendido, con un dolor que me enseñó más que cualquier alegría, el lugar inmenso que ocupas en mi vida.
+<br>
+Eres lo más preciado en mi vida porque, en un mundo de cosas pasajeras y afectos superficiales, tu amor ha sido el ancla y la brújula. Porque tu risa no es solo un sonido, es el himno que ilumina mis días grises. Porque tu fuerza silenciosa ha sido el pilar donde me he apoyado en mis momentos más frágiles, y tu ternura, el refugio donde he encontrado una paz que no existe en ningún otro lugar.
+<br>
+Eres lo más preciado en los detalles que se han vuelto sagrados: en la forma en que tu presencia cambia las cosas cuando estamos cerca, en el calor de tu mano que se entrelaza con la mía sin necesidad de preguntas, en el sonido de tu voz cuando me dices cositas como un simple TE AMO o cuando demuestras preocuparte por mi. Eres lo más preciado en los sueños que compartimos, que no son solo planes, sino extensiones del amor que abunda en mi corazon.
+<br>
+Lo eres porque, al conocerte, conocí una versión mejor de mí mismo. Porque contigo no solo quiero ser feliz; quiero ser bueno, quiero ser digno, quiero ser el hombre que merece estar a tu lado, el que te haga sentir amada y segura. Has despertado en mí una bondad, una valentía y una esperanza que no sabía que existían. Has hecho que mi mundo, que antes era en blanco y negro, estalle en colores, y eso no es algo que se encuentre dos veces en la vida.
+<br>
+Incluso en la sombra de mis errores, esta verdad no hizo más que afianzarse. Ver el valor de lo que puse en riesgo fue como ver una joya invaluable bajo una luz cruda y despiadada. Y confirmó, sin lugar a dudas, que no hay posesión, logro, ni sueño en este mundo que se equipare a tu lugar en mi vida. Todo lo que soy, todo lo que aspiro a ser, cobra sentido porque tú estás en el centro de esa aspiración, sobretodo porque se que sin ti mi mundo perdera el sentido.
+<br>
+Por eso, hoy y siempre, quiero que lo sepas con la misma claridad con la que yo lo siento: Eres mi tesoro más grande. El regalo inesperado que la vida me dio, la razón por la que mi corazón late con más fuerza y mi futuro cobra sentido. Prometo honrar ese valor, cuidarlo con devoción, y dedicar cada día de mi vida a demostrártelo, no solo con palabras, sino con una presencia fiel, un respeto inquebrantable y un amor que crece y se purifica con el tiempo, espero que despues de estas palabras puedas porfin perdonarme.
+<br>
+Porque al final de mis días, si miro atrás, el único legado del que estaré verdaderamente orgulloso será el de haber amado y haber sido amado por ti.
+<br>
+Eres, simplemente, mi todo.
+<br>
+Con todo el amor que cabe en un corazón,
+<br>
+El hombre que ama mucho: <b> Israel Acarapi</b>
+        </p>
+    </div>
+
+<script>
+    // NAVBAR RESPONSIVE
+    const btn = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // CARTA
+    const openCartaBtn = document.getElementById('openCarta');
+    const closeCartaBtn = document.getElementById('closeCarta');
+    const carta = document.getElementById('carta');
+
+    openCartaBtn.addEventListener('click', () => {
+        carta.classList.add('active');
+        carta.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    closeCartaBtn.addEventListener('click', () => {
+        carta.classList.remove('active');
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ESTILOS PARA LA CARTA */
+        .carta {
+        display: none;
+        max-width: 600px; /* Más ancho */
+        margin: 20px auto;
+        padding: 20px;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.5;
+        position: relative;
+        }
+
+        .carta.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .carta-close {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            background: var(--pink-dark);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav">
+        <div class="logo">❤️ El rincón de Angela</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="carta1.html">Carta 1</a>
+            <a href="carta2.html">Carta 2</a>
+            <a href="carta3.html">Carta 3</a>
+            <a href="carta4.html">Carta 4</a>
+            <a href="carta5.html">Carta 5</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <h1>❤️ El rincón de Angela</h1>
+        <p>Haz clic en el siguiente boton para la sopresa uwu</p>
+        <button class="btn" id="openCarta">Abrir Carta 💖</button>
+    </section>
+
+    <!-- CARTA -->
+    <div class="carta" id="carta">
+        <button class="carta-close" id="closeCarta">&times;</button>
+        <h2>Querida Angela</h2>
+        <p style="text-align: justify;">
+Esta pagina, que hoy lleno con palabras, es el reflejo de lo que tú has hecho con mi vida: la has llenado por completo de sentido. Antes de conocerte, vivía mi vida de manera triste y gris, donde los días se sucedían unos a otros sin mucha diferencia a falta de un amor tan bello uwu. Pero tú llegaste, y fue como si toda esa tristeza y ese mundo grisaseo cambiaran de color. No fue un cambio repentino y estridente, sino una transformación profunda y serena, como la primavera que despierta a la tierra dormida. Y en ese despertar, me ayudaste a ver no solo el mundo, sino a mí mismo, con nuevos ojos.
+<br>
+Porque tu amor mi Angela mi reyna, no eres solo un refugio cálido donde descansar. Eres también la fuerza gentil que me impulsa a ser mejor. Contigo a mi lado, he descubierto fortalezas que no sabía que tenía y he enfrentado debilidades que antes ignoraba. Me has enseñado, como se debe amar a una mujer tan bella y valerosa como tu con tu ejemplo diario, que la bondad no es debilidad, sino la mayor fortaleza. Que la paciencia puede mover montañas y que la comprensión es el puente más seguro entre dos almas. Al verte afrontar la vida con tanta gracia y determinación, y sobretodo con esa pasión que te caracteriza, algo en mí se alinea, se inspira y quiere crecer.
+<br>
+Hay una paz profunda en tu forma de ser, que aunque aveces me trates mal, tu simple existencia calma mis tormentas internas. Cuando la duda o el desaliento llaman a mi puerta, el solo recuerdo de tu sonrisa, o la forma en que tus ojos brillan cuando hablas de lo que amas, extraño mucho tus besos y tus actos de amor, espero eso pueda volver, porque me haria muy feliz. Me recuerdas lo que es importante, no con sermones, sino con tu simple y poderosa verdad, aunque aveces duela. Contigo, los problemas ya no parecen muros infranqueables, sino retos que podemos abordar juntos, y esa perspectiva lo cambia todo.
+<br>
+Eres mi confidente más leal, la persona con quien puedo ser exactamente quien soy, sin máscaras ni temores. En tu presencia, no tengo que fingir fortaleza, porque tu abrazo es lo suficientemente fuerte para los dos cuando flaqueo, espero volver a recuperar esa personalidad tuya. Esa libertad de ser auténtico, completamente vulnerable y completamente aceptado, es el regalo más preciado que alguien me ha dado. Ha sanado partes de mí que creía olvidadas y ha construido los cimientos de una confianza que no sabía posible.
+<br>
+Y más allá de lo que haces por mí, te amo por lo que eres. Te amo por la compasión que me tienes, por la inteligencia brillante con que ves el mundo y con la que demuestras quien manda dia a dia, por tu risa sincera que es la mejor música. Te amo por los pequeños gestos: tu trato amable, tu mano que busca la mía en silencio, tus palabras de aliento que aunque aveces se sientan como riñas, lo haces porque te preocupas. Te amo por el fuego de tu espíritu y por la ternura de tu corazón. Eres una combinación de fuerza y dulzura que me deja sin aliento y me llena de admiración cada día.
+<br>
+Soñar el futuro a tu lado no es solo un deseo, es mi mayor aspiración. Imagino un camino largo por delante, no como una línea recta y perfecta, sino como un paisaje variado que debemos explorar juntos, y sobretodo si me permites seguir a tu lado. Sueño con construir, aprender, equivocarnos y volver a empezar, siempre de la mano. Sueño con ser para ti el mismo apoyo inquebrantable que tú eres para mí, el mismo refugio y el mismo impulso. Contigo, el mañana no da miedo, brilla con la promesa de un "nosotros" que lo puede todo, pero sin ti, siento que el mundo se me acaba.
+<br>
+Por todo esto y por demas cosas, te amo. Te amo no solo con la pasión del primer día, sino con la profundidad tranquila y firme que da el conocer un alma y reconocerla como hogar. Mi amor por ti es el principio y el fin de mis días, la razón detrás de cada esfuerzo por mejorar, y la certeza más dulce que guardo en mi pecho.
+<br>
+Eres, simplemente, el mejor regalo que la vida me ha dado.
+<br>
+Con todo mi amor, por siempre,
+<br>
+Tu novio querido y futuro esposo:<b> Israel Acarapi</b> 
+        </p>
+    </div>
+
+<script>
+    // NAVBAR RESPONSIVE
+    const btn = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // CARTA
+    const openCartaBtn = document.getElementById('openCarta');
+    const closeCartaBtn = document.getElementById('closeCarta');
+    const carta = document.getElementById('carta');
+
+    openCartaBtn.addEventListener('click', () => {
+        carta.classList.add('active');
+        carta.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    closeCartaBtn.addEventListener('click', () => {
+        carta.classList.remove('active');
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de Amor</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        /* ESTILOS PARA LA CARTA */
+        .carta {
+        display: none;
+        max-width: 600px; /* Más ancho */
+        margin: 20px auto;
+        padding: 20px;
+        background: var(--card);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        font-size: 18px;
+        line-height: 1.5;
+        position: relative;
+        }
+
+        .carta.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .carta-close {
+            position: absolute;
+            top: 10px;
+            right: 12px;
+            background: var(--pink-dark);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAV -->
+    <header class="nav">
+        <div class="logo">❤️ El rincón de Angela</div>
+        <button class="nav-toggle" id="navToggle">☰</button>
+
+        <nav class="nav-menu" id="navMenu">
+            <a href="index.html">Inicio</a>
+            <a href="carta1.html">Carta 1</a>
+            <a href="carta2.html">Carta 2</a>
+            <a href="carta3.html">Carta 3</a>
+            <a href="carta4.html">Carta 4</a>
+            <a href="carta5.html">Carta 5</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+        <h1>❤️ El rincón de Angela</h1>
+        <p>Haz clic en el siguiente boton para la sopresa uwu</p>
+        <button class="btn" id="openCarta">Abrir Carta 💖</button>
+    </section>
+
+    <!-- CARTA -->
+    <div class="carta" id="carta">
+        <button class="carta-close" id="closeCarta">&times;</button>
+        <h2>Mi amor, mi verdad, mi sueño y mi todo: Angela Quispe</h2>
+        <p style="text-align: justify;">
+Esta hoja pretende abarcar todo lo anterior: la profundidad de mi amor, el peso de mi error, la esperanza de nuestro futuro y la verdad más esencial de mi existencia. Si las palabras se quedan cortas, que mi corazón, que late en cada letra, complete los espacios en blanco.
+<br>
+Eres el amor que transformó mi universo.
+Antes de ti, mi vida era como una carrera a medio terminar. Llegaste túy de pronto, todo encajó. No solo llenaste los vacíos; les diste color, armonía y un propósito al cual aspiro todos los dias. Me enseñaste que el amor verdadero no es solo un refugio, sino el terreno fértil donde crece lo mejor de uno mismo. Contigo, he querido ser más paciente, más valiente, más generoso. Tu simple existencia es mi mayor inspiración para mejorar cada día. En tu paz he encontrado calma, en tu sonrisa he encontrado alegría, y en tu confianza, la fuerza para creer en mí.
+<br>
+Frente a ese amor inmenso, cometí una terrible torpeza: te fallé.
+Con todo el dolor que una confesión puede contener, reconozco que te mentí. Rompí la confianza, todo el trayecto que estabamos construyendo durante 4 años. Fue un acto completamente de egoiosmo, a razon del miedo que me provoco que me denunciaran, no actue como deberia, y me siento arrepentido. No hay excusa. Solo hay un arrepentimiento que habita en mis huesos y la comprensión lacerante del dolor y la duda que sembré en ti. Te pido perdón, no como un salvedad, sino desde el fondo de mi alma, por haber dañado el vínculo más preciado que tengo.
+<br>
+Porque, precisamente por ser lo más preciado, no puedo dejar de luchar por nosotros.
+Sé que mis acciones pusieron en pausa los sueños que teniamos juntos. Esos planes, esas ilusiones compartidas, se nublaron. Hoy, con humildad y con una esperanza que se aferra a lo que somos en esencia, te pido que contemplemos la posibilidad de retomar nuestros sueños. No de volver atrás, sino de avanzar desde un nuevo lugar asi como tu me dijiste, uno construido sobre la honestidad radical, la comunicación sin muros y una lección duramente aprendida. Sueño con alinear mi futuro al tuyo, con caminar a tu lado, demostrandotre dia a dia que soy el hombre que necesitas, pero con los ojos y el corazón bien abiertos, hacia ese horizonte que solo tiene sentido si estás tú en él.
+<br>
+Y es que todo este amor, este arrepentimiento y esta esperanza, nacen de una verdad absoluta e inquebrantable: tu Angela Marisol Quispe Choque eres lo mas preciado, y no descansare hasta que seas mi esposa.
+No es una frase, es mi realidad más tangible. Eres el tesoro con el que ningún error, por grande que sea, puede competir. Lo entendí con brutal claridad cuando pensé que podía perderte. Eres lo más valioso en cada detalle cotidiano, en cada sueño grande, en la calma y en la tormenta. Eres el espejo donde veo mi mejor yo y el refugio donde encuentro paz. Mi mundo entero, su sentido, su belleza y su promesa, giran alrededor de ti.
+<br>
+Por todo esto, te ofrezco no solo palabras, sino la persona en la que me estoy convirtiendo: alguien dedicado a merecerte cada día. Te ofrezco mi tiempo, mi paciencia y mi compromiso inquebrantable para reconstruir, paso a paso cumpliendo las expectativas, la confianza que destrocé. Para demostrarte que este amor, que es el más grande que he conocido, es también el más fuerte y el más dispuesto a crecer, a sanar y a soñar de nuevo.
+<br>
+Solo te pido que guardes estas palabras, y que recuerdes, en el silencio de tu corazón, que eres amada de una manera profunda, sincera y eterna. Que aquí estaré, trabajando, esperando y soñando contigo, hoy y siempre.
+<br>
+Con todo mi amor, mi respeto y la esperanza de un futuro juntos,
+<br>
+El hombre que sera tu esposo y dueño: <b> Israel Acarapi</b>
+        </p>
+    </div>
+
+<script>
+    // NAVBAR RESPONSIVE
+    const btn = document.getElementById('navToggle');
+    const menu = document.getElementById('navMenu');
+
+    btn.addEventListener('click', () => {
+        menu.classList.toggle('active');
+    });
+
+    // CARTA
+    const openCartaBtn = document.getElementById('openCarta');
+    const closeCartaBtn = document.getElementById('closeCarta');
+    const carta = document.getElementById('carta');
+
+    openCartaBtn.addEventListener('click', () => {
+        carta.classList.add('active');
+        carta.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    closeCartaBtn.addEventListener('click', () => {
+        carta.classList.remove('active');
+    });
+</script>
+</body>
+</html>
